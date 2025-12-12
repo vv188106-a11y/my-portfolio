@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>K VENKATESH — Ultra Modern Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins, sans-serif;}
+  body{background:#000;color:white;overflow-x:hidden;}
+
+  /* HERO SECTION */
+  .hero{
+    height:100vh;
+    background: linear-gradient(135deg,#ff0077,#000,#0044ff);
+    display:flex;justify-content:center;align-items:center;
+    text-align:center;
+    padding:20px;
+  }
+  .hero .inner{
+    max-width:700px;
+    animation:fadein 1.2s ease;
+  }
+  @keyframes fadein{
+    from{opacity:0;transform:translateY(20px);} to{opacity:1;transform:translateY(0);} }
+
+  .hero img{
+    width:180px;height:180px;border-radius:50%;object-fit:cover;
+    border:4px solid white;box-shadow:0 0 25px rgba(255,0,140,0.9);
+    margin-bottom:20px;
+  }
+  .hero h1{font-size:42px;font-weight:700;letter-spacing:1px;}
+  .hero h2{font-size:20px;color:#dcdcdc;margin-top:6px;}
+  .btn{
+    margin-top:22px;display:inline-block;
+    padding:12px 26px;border-radius:30px;font-weight:600;
+    background:linear-gradient(90deg,#ff0095,#ff0077);
+    color:white;text-decoration:none;
+    box-shadow:0 8px 20px rgba(255,0,140,0.5);
+    transition:0.3s;
+  }
+  .btn:hover{transform:scale(1.05);} 
+
+  /* SECTION */
+  section{padding:80px 20px;max-width:1100px;margin:auto;}
+  h2.title{font-size:32px;font-weight:700;margin-bottom:20px;text-align:center;}
+  p.center{max-width:700px;margin:auto;text-align:center;color:#ccc;font-size:15px;}
+
+  /* SKILLS */
+  .skills-box{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:40px;}
+  .skill{
+    width:160px;height:160px;border-radius:20px;padding:20px;
+    background:linear-gradient(135deg,#101010,#1a1a1a);
+    border:1px solid #333;text-align:center;
+    box-shadow:0 0 15px rgba(255,0,140,0.3);
+    transition:0.3s;
+  }
+  .skill:hover{transform:translateY(-8px);} 
+  .skill h3{margin-top:30px;font-size:20px;}
+
+  /* PROJECTS */
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:40px;}
+  .project{
+    padding:20px;border-radius:18px;
+    background:linear-gradient(135deg,#0d0d0d,#191919);
+    border:1px solid #333;
+    transition:0.3s; 
+    box-shadow:0 0 15px rgba(0,140,255,0.35);
+  }
+  .project:hover{transform:translateY(-5px);} 
+  .project h3{font-size:20px;margin-bottom:10px;}
+  .project p{color:#ccc;font-size:14px;}
+
+  /* CONTACT */
+  .contact-box{text-align:center;margin-top:40px;}
+  .contact-box a{
+    text-decoration:none;color:white;font-weight:600;font-size:18px;
+    display:inline-block;margin-top:15px;
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="inner">
+    <img src="assets/portrait.jpg" alt="Profile Photo">
+    <h1>K VENKATESH</h1>
+    <h2>Web Developer • HTML • CSS • JavaScript</h2>
+    <a href="K VENKATESH resume.pdf" class="btn">Download Resume</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <h2 class="title">About Me</h2>
+  <p class="center">Passionate and fast-learning Web Developer with strong frontend skills. I build modern websites using HTML, CSS, JavaScript and love creating beautiful UI/UX designs that feel premium and smooth.</p>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2 class="title">Skills</h2>
+  <div class="skills-box">
+    <div class="skill"><h3>HTML</h3></div>
+    <div class="skill"><h3>CSS</h3></div>
+    <div class="skill"><h3>JavaScript</h3></div>
+    <div class="skill"><h3>Responsive UI</h3></div>
+    <div class="skill"><h3>GitHub</h3></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2 class="title">Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <h3>AI Chat UI</h3>
+      <p>A clean, modern chat interface created using HTML & CSS with smooth animations.</p>
+    </div>
+    <div class="project">
+      <h3>IoT Distance Detector</h3>
+      <p>Developed an IoT proximity detection system using sensors for academic project.</p>
+    </div>
+    <div class="project">
+      <h3>JS Mini Apps</h3>
+      <p>To-do app, calculator, animations & DOM-based projects using JavaScript.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2 class="title">Contact Me</h2>
+  <div class="contact-box">
+    <p>Email: <a href="mailto:vv188106@gmail.com">vv188106@gmail.com</a></p>
+    <p>Phone: <a href="tel:7989255948">7989255948</a></p>
+  </div>
+</section>
+
+</body>
+</html>
